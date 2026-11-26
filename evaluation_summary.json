@@ -1,0 +1,46 @@
+{
+  "dataset_rows_original": 2508,
+  "duplicate_rows_removed": 8,
+  "rows_after_duplicate_removal": 2500,
+  "features": 11,
+  "numeric_features": [
+    "Area_sqft",
+    "Bedrooms",
+    "Bathrooms",
+    "Property_Age",
+    "Lot_Area_sqft",
+    "Construction_Quality"
+  ],
+  "categorical_features": [
+    "Garage_Type",
+    "Location",
+    "Property_Type",
+    "Condition",
+    "Garden"
+  ],
+  "train_rows": 2000,
+  "test_rows": 500,
+  "best_model": "Linear Regression",
+  "best_model_metrics": {
+    "Model": "Linear Regression",
+    "MAE_INR": 582514.6436295607,
+    "RMSE_INR": 733048.1349845795,
+    "R2": 0.789641184207887
+  },
+  "missing_values_before_imputation": {
+    "Area_sqft": 38,
+    "Bedrooms": 0,
+    "Bathrooms": 0,
+    "Property_Age": 0,
+    "Lot_Area_sqft": 38,
+    "Construction_Quality": 0,
+    "Garage_Type": 332,
+    "Location": 0,
+    "Property_Type": 0,
+    "Condition": 38,
+    "Garden": 0,
+    "SalePrice_INR": 0
+  },
+  "target_mean_INR": 7760548.1728,
+  "target_median_INR": 7742659.5
+}

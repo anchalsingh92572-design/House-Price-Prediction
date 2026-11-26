@@ -1,0 +1,6 @@
+AIA House Price Prediction
+Rows: 2500
+Best model: Linear Regression
+MAE INR: 582514.64
+RMSE INR: 733048.13
+R2: 0.78964
